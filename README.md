@@ -134,16 +134,6 @@ Cura-X addresses these challenges using modern web technologies and AI-assisted 
 
 ---
 
-## 👨‍💻 Contributors
-
-### Unmesh Patil
-Computer Engineering Student | Full Stack Developer
-
-### Dhiraj Patil
-Computer Engineering Student
-
----
-
 ## ⭐ If you like this project
 
 Give it a star ⭐ and feel free to contribute!
